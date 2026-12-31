@@ -1,0 +1,32 @@
+{
+    "Scope":  "All",
+    "Time":  "2026-12-27T15:14:06.2111005+03:00",
+    "Passed":  true,
+    "TestTag":  "Kod120-print-c12ec89aee1f405d94ab47c5ea7baaee",
+    "Queues":  [
+                   {
+                       "Captured":  true,
+                       "Queue":  "IST-PRN01",
+                       "JobId":  12,
+                       "Address":  "10.120.10.41"
+                   },
+                   {
+                       "Captured":  true,
+                       "Queue":  "IST-PRN02",
+                       "JobId":  13,
+                       "Address":  "10.120.10.42"
+                   },
+                   {
+                       "Captured":  true,
+                       "Queue":  "ANK-PRN01",
+                       "JobId":  14,
+                       "Address":  "10.120.20.41"
+                   },
+                   {
+                       "Captured":  true,
+                       "Queue":  "ANK-PRN02",
+                       "JobId":  15,
+                       "Address":  "10.120.20.42"
+                   }
+               ]
+}

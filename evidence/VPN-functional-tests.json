@@ -1,0 +1,289 @@
+{
+    "VM":  "VPN-CL01",
+    "RunId":  "d01350b1-5e0f-4c7d-82f5-84deaf66aa94",
+    "Started":  "2026-12-27T23:12:32.1589454+03:00",
+    "Phase":  "ClientCasesPassedAwaitingNpsEvidence",
+    "Passed":  false,
+    "ClientCasesPassed":  true,
+    "NpsEvidenceRequired":  true,
+    "Cases":  [
+                  {
+                      "Department":  "Yazilim",
+                      "UserName":  "KODYAZILIM120\\ademir",
+                      "ExpectedAllowed":  true,
+                      "Started":  "2026-12-27T23:12:39.1253322+03:00",
+                      "AllowedServerProbes":  [
+                                                  {
+                                                      "Port":  389,
+                                                      "Connected":  true,
+                                                      "Error":  null,
+                                                      "Time":  "2026-12-27T23:14:24.4657099+03:00",
+                                                      "Address":  "10.120.10.10"
+                                                  },
+                                                  {
+                                                      "Port":  80,
+                                                      "Connected":  true,
+                                                      "Error":  null,
+                                                      "Time":  "2026-12-27T23:14:24.8369512+03:00",
+                                                      "Address":  "10.120.10.20"
+                                                  },
+                                                  {
+                                                      "Port":  389,
+                                                      "Connected":  true,
+                                                      "Error":  null,
+                                                      "Time":  "2026-12-27T23:14:25.1388582+03:00",
+                                                      "Address":  "10.120.20.10"
+                                                  }
+                                              ],
+                      "ForbiddenProbes":  [
+                                              {
+                                                  "Connected":  false,
+                                                  "Error":  null,
+                                                  "Time":  "2026-12-27T23:14:32.6662123+03:00",
+                                                  "Port":  5985,
+                                                  "Address":  "10.120.10.1",
+                                                  "SelectedPrefix":  "10.120.10.1/32",
+                                                  "SelectedRouteInterfaceIndex":  24
+                                              },
+                                              {
+                                                  "Connected":  false,
+                                                  "Error":  null,
+                                                  "Time":  "2026-12-27T23:14:32.9152508+03:00",
+                                                  "Port":  5985,
+                                                  "Address":  "10.120.20.1",
+                                                  "SelectedPrefix":  "10.120.20.1/32",
+                                                  "SelectedRouteInterfaceIndex":  24
+                                              }
+                                          ],
+                      "CreatedRoutes":  [
+                                            "10.120.10.1/32",
+                                            "10.120.20.1/32"
+                                        ],
+                      "ClientChecksPassed":  true,
+                      "Dial":  {
+                                   "TimedOut":  false,
+                                   "Error":  "",
+                                   "Output":  "Connecting to KodYazilim120...\nVerifying username and password...\nRegistering your computer on the network...\nSuccessfully connected to KodYazilim120.\nCommand completed successfully.\n",
+                                   "Exit":  0
+                               },
+                      "ConnectionStatus":  "Connected",
+                      "VpnAddresses":  [
+                                           "10.120.200.1"
+                                       ],
+                      "ExpectedPoolUsed":  true,
+                      "ActiveServerRoutes":  [
+                                                 {
+                                                     "DestinationPrefix":  "10.120.20.10/32",
+                                                     "InterfaceIndex":  24,
+                                                     "RouteMetric":  1,
+                                                     "NextHop":  "0.0.0.0"
+                                                 },
+                                                 {
+                                                     "DestinationPrefix":  "10.120.10.20/32",
+                                                     "InterfaceIndex":  24,
+                                                     "RouteMetric":  1,
+                                                     "NextHop":  "0.0.0.0"
+                                                 },
+                                                 {
+                                                     "DestinationPrefix":  "10.120.10.10/32",
+                                                     "InterfaceIndex":  24,
+                                                     "RouteMetric":  1,
+                                                     "NextHop":  "0.0.0.0"
+                                                 }
+                                             ],
+                      "Disconnect":  {
+                                         "TimedOut":  false,
+                                         "Error":  "",
+                                         "Output":  "Command completed successfully.\n",
+                                         "Exit":  0
+                                     },
+                      "Finished":  "2026-12-27T23:14:38.1282152+03:00"
+                  },
+                  {
+                      "Department":  "Test",
+                      "UserName":  "KODYAZILIM120\\nyavuz",
+                      "ExpectedAllowed":  true,
+                      "Started":  "2026-12-27T23:14:39.1916220+03:00",
+                      "AllowedServerProbes":  [
+                                                  {
+                                                      "Port":  389,
+                                                      "Connected":  true,
+                                                      "Error":  null,
+                                                      "Time":  "2026-12-27T23:14:53.4920395+03:00",
+                                                      "Address":  "10.120.10.10"
+                                                  },
+                                                  {
+                                                      "Port":  80,
+                                                      "Connected":  true,
+                                                      "Error":  null,
+                                                      "Time":  "2026-12-27T23:14:53.6488609+03:00",
+                                                      "Address":  "10.120.10.20"
+                                                  },
+                                                  {
+                                                      "Port":  389,
+                                                      "Connected":  true,
+                                                      "Error":  null,
+                                                      "Time":  "2026-12-27T23:14:53.9033999+03:00",
+                                                      "Address":  "10.120.20.10"
+                                                  }
+                                              ],
+                      "ForbiddenProbes":  [
+                                              {
+                                                  "Connected":  false,
+                                                  "Error":  null,
+                                                  "Time":  "2026-12-27T23:14:55.4933180+03:00",
+                                                  "Port":  5985,
+                                                  "Address":  "10.120.10.1",
+                                                  "SelectedPrefix":  "10.120.10.1/32",
+                                                  "SelectedRouteInterfaceIndex":  24
+                                              },
+                                              {
+                                                  "Connected":  false,
+                                                  "Error":  null,
+                                                  "Time":  "2026-12-27T23:15:02.5597439+03:00",
+                                                  "Port":  5985,
+                                                  "Address":  "10.120.20.1",
+                                                  "SelectedPrefix":  "10.120.20.1/32",
+                                                  "SelectedRouteInterfaceIndex":  24
+                                              }
+                                          ],
+                      "CreatedRoutes":  [
+                                            "10.120.10.1/32",
+                                            "10.120.20.1/32"
+                                        ],
+                      "ClientChecksPassed":  true,
+                      "Dial":  {
+                                   "TimedOut":  false,
+                                   "Error":  "",
+                                   "Output":  "Connecting to KodYazilim120...\nVerifying username and password...\nRegistering your computer on the network...\nSuccessfully connected to KodYazilim120.\nCommand completed successfully.\n",
+                                   "Exit":  0
+                               },
+                      "ConnectionStatus":  "Connected",
+                      "VpnAddresses":  [
+                                           "10.120.200.2"
+                                       ],
+                      "ExpectedPoolUsed":  true,
+                      "ActiveServerRoutes":  [
+                                                 {
+                                                     "DestinationPrefix":  "10.120.20.10/32",
+                                                     "InterfaceIndex":  24,
+                                                     "RouteMetric":  1,
+                                                     "NextHop":  "0.0.0.0"
+                                                 },
+                                                 {
+                                                     "DestinationPrefix":  "10.120.10.20/32",
+                                                     "InterfaceIndex":  24,
+                                                     "RouteMetric":  1,
+                                                     "NextHop":  "0.0.0.0"
+                                                 },
+                                                 {
+                                                     "DestinationPrefix":  "10.120.10.10/32",
+                                                     "InterfaceIndex":  24,
+                                                     "RouteMetric":  1,
+                                                     "NextHop":  "0.0.0.0"
+                                                 }
+                                             ],
+                      "Disconnect":  {
+                                         "TimedOut":  false,
+                                         "Error":  "",
+                                         "Output":  "Command completed successfully.\n",
+                                         "Exit":  0
+                                     },
+                      "Finished":  "2026-12-27T23:15:10.8113662+03:00"
+                  },
+                  {
+                      "Department":  "IK",
+                      "UserName":  "KODYAZILIM120\\hcelik",
+                      "ExpectedAllowed":  false,
+                      "Started":  "2026-12-27T23:15:12.1025443+03:00",
+                      "AllowedServerProbes":  [
+
+                                              ],
+                      "ForbiddenProbes":  [
+
+                                          ],
+                      "CreatedRoutes":  [
+
+                                        ],
+                      "ClientChecksPassed":  true,
+                      "Dial":  {
+                                   "TimedOut":  false,
+                                   "Error":  "",
+                                   "Output":  "Connecting to KodYazilim120...\nVerifying username and password...\n\nRemote Access error 812 - The connection was prevented because of a policy configured on your RAS/VPN server. Specifically, the authentication method used by the server to verify your username and password may not match the authentication method configured in your connection profile. Please contact the Administrator of the RAS server and notify them of this error.\n\nFor more help on this error:\n\tType \u0027hh netcfg.chm\u0027\n\tIn help, click Troubleshooting, then Error Messages, then 812\n",
+                                   "Exit":  812
+                               },
+                      "ConnectionStatus":  "Disconnected",
+                      "Disconnect":  {
+                                         "TimedOut":  false,
+                                         "Error":  "",
+                                         "Output":  "No connections\nCommand completed successfully.\n",
+                                         "Exit":  0
+                                     },
+                      "Finished":  "2026-12-27T23:16:18.3695540+03:00"
+                  },
+                  {
+                      "Department":  "Satis",
+                      "UserName":  "KODYAZILIM120\\skurt",
+                      "ExpectedAllowed":  false,
+                      "Started":  "2026-12-27T23:16:19.1768670+03:00",
+                      "AllowedServerProbes":  [
+
+                                              ],
+                      "ForbiddenProbes":  [
+
+                                          ],
+                      "CreatedRoutes":  [
+
+                                        ],
+                      "ClientChecksPassed":  true,
+                      "Dial":  {
+                                   "TimedOut":  false,
+                                   "Error":  "",
+                                   "Output":  "Connecting to KodYazilim120...\nVerifying username and password...\n\nRemote Access error 812 - The connection was prevented because of a policy configured on your RAS/VPN server. Specifically, the authentication method used by the server to verify your username and password may not match the authentication method configured in your connection profile. Please contact the Administrator of the RAS server and notify them of this error.\n\nFor more help on this error:\n\tType \u0027hh netcfg.chm\u0027\n\tIn help, click Troubleshooting, then Error Messages, then 812\n",
+                                   "Exit":  812
+                               },
+                      "ConnectionStatus":  "Disconnected",
+                      "Disconnect":  {
+                                         "TimedOut":  false,
+                                         "Error":  "",
+                                         "Output":  "No connections\nCommand completed successfully.\n",
+                                         "Exit":  0
+                                     },
+                      "Finished":  "2026-12-27T23:16:25.9339607+03:00"
+                  }
+              ],
+    "CleanupErrors":  [
+
+                      ],
+    "Profile":  {
+                    "Name":  "KodYazilim120",
+                    "ServerAddress":  "192.168.1.120",
+                    "TunnelType":  "L2tp",
+                    "AuthenticationMethod":  [
+                                                 "MsChapv2"
+                                             ],
+                    "EncryptionLevel":  "Required",
+                    "SplitTunneling":  true
+                },
+    "UnfilteredBaseline":  {
+                               "VM":  "IST-SRV01",
+                               "Time":  "2026-12-27T22:59:15.8260615+03:00",
+                               "Passed":  true,
+                               "Targets":  [
+                                               {
+                                                   "Port":  5985,
+                                                   "Reachable":  true,
+                                                   "Address":  "10.120.10.1",
+                                                   "Checked":  "2026-12-27T22:59:17.3374653+03:00"
+                                               },
+                                               {
+                                                   "Port":  5985,
+                                                   "Reachable":  true,
+                                                   "Address":  "10.120.20.1",
+                                                   "Checked":  "2026-12-27T22:59:17.6057557+03:00"
+                                               }
+                                           ],
+                               "Finished":  "2026-12-27T22:59:18.6037704+03:00"
+                           },
+    "Finished":  "2026-12-27T23:16:29.2265229+03:00"
+}

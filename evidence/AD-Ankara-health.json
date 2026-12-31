@@ -1,0 +1,126 @@
+{
+    "VM":  "ANK-DC01",
+    "Time":  "2026-12-27T15:09:03.9697565+03:00",
+    "Passed":  true,
+    "Result":  {
+                   "Passed":  true,
+                   "Checked":  "2026-12-27T15:13:17.9337811+03:00",
+                   "Controller":  {
+                                      "HostName":  "ANK-DC01.kodyazilim120.local",
+                                      "Domain":  "kodyazilim120.local",
+                                      "Site":  "Ankara",
+                                      "IsReadOnly":  false,
+                                      "IsGlobalCatalog":  true
+                                  },
+                   "Services":  [
+                                    {
+                                        "Name":  "DNS",
+                                        "Status":  "Running"
+                                    },
+                                    {
+                                        "Name":  "Netlogon",
+                                        "Status":  "Running"
+                                    },
+                                    {
+                                        "Name":  "NTDS",
+                                        "Status":  "Running"
+                                    }
+                                ],
+                   "Replication":  [
+                                       {
+                                           "Server":  "ANK-DC01.kodyazilim120.local",
+                                           "Partner":  "IST-DC01",
+                                           "Partition":  "DC=kodyazilim120,DC=local",
+                                           "LastReplicationAttempt":  "0",
+                                           "LastReplicationSuccess":  "2026-12-27 15:10:12",
+                                           "LastReplicationResult":  0,
+                                           "ConsecutiveReplicationFailures":  0
+                                       },
+                                       {
+                                           "Server":  "ANK-DC01.kodyazilim120.local",
+                                           "Partner":  "IST-DC01",
+                                           "Partition":  "CN=Configuration,DC=kodyazilim120,DC=local",
+                                           "LastReplicationAttempt":  "0",
+                                           "LastReplicationSuccess":  "2026-12-27 15:10:13",
+                                           "LastReplicationResult":  0,
+                                           "ConsecutiveReplicationFailures":  0
+                                       },
+                                       {
+                                           "Server":  "ANK-DC01.kodyazilim120.local",
+                                           "Partner":  "IST-DC01",
+                                           "Partition":  "CN=Schema,CN=Configuration,DC=kodyazilim120,DC=local",
+                                           "LastReplicationAttempt":  "0",
+                                           "LastReplicationSuccess":  "2026-12-27 15:10:13",
+                                           "LastReplicationResult":  0,
+                                           "ConsecutiveReplicationFailures":  0
+                                       },
+                                       {
+                                           "Server":  "ANK-DC01.kodyazilim120.local",
+                                           "Partner":  "IST-DC01",
+                                           "Partition":  "DC=ForestDnsZones,DC=kodyazilim120,DC=local",
+                                           "LastReplicationAttempt":  "0",
+                                           "LastReplicationSuccess":  "2026-12-27 15:10:13",
+                                           "LastReplicationResult":  0,
+                                           "ConsecutiveReplicationFailures":  0
+                                       },
+                                       {
+                                           "Server":  "ANK-DC01.kodyazilim120.local",
+                                           "Partner":  "IST-DC01",
+                                           "Partition":  "DC=DomainDnsZones,DC=kodyazilim120,DC=local",
+                                           "LastReplicationAttempt":  "0",
+                                           "LastReplicationSuccess":  "2026-12-27 15:10:14",
+                                           "LastReplicationResult":  0,
+                                           "ConsecutiveReplicationFailures":  0
+                                       },
+                                       {
+                                           "Server":  "IST-DC01.kodyazilim120.local",
+                                           "Partner":  "ANK-DC01",
+                                           "Partition":  "DC=kodyazilim120,DC=local",
+                                           "LastReplicationAttempt":  "0",
+                                           "LastReplicationSuccess":  "2026-12-27 15:12:11",
+                                           "LastReplicationResult":  0,
+                                           "ConsecutiveReplicationFailures":  0
+                                       },
+                                       {
+                                           "Server":  "IST-DC01.kodyazilim120.local",
+                                           "Partner":  "ANK-DC01",
+                                           "Partition":  "CN=Configuration,DC=kodyazilim120,DC=local",
+                                           "LastReplicationAttempt":  "0",
+                                           "LastReplicationSuccess":  "2026-12-27 15:12:15",
+                                           "LastReplicationResult":  0,
+                                           "ConsecutiveReplicationFailures":  0
+                                       },
+                                       {
+                                           "Server":  "IST-DC01.kodyazilim120.local",
+                                           "Partner":  "ANK-DC01",
+                                           "Partition":  "CN=Schema,CN=Configuration,DC=kodyazilim120,DC=local",
+                                           "LastReplicationAttempt":  "0",
+                                           "LastReplicationSuccess":  "2026-12-27 15:12:13",
+                                           "LastReplicationResult":  0,
+                                           "ConsecutiveReplicationFailures":  0
+                                       },
+                                       {
+                                           "Server":  "IST-DC01.kodyazilim120.local",
+                                           "Partner":  "ANK-DC01",
+                                           "Partition":  "DC=ForestDnsZones,DC=kodyazilim120,DC=local",
+                                           "LastReplicationAttempt":  "0",
+                                           "LastReplicationSuccess":  "2026-12-27 15:12:12",
+                                           "LastReplicationResult":  0,
+                                           "ConsecutiveReplicationFailures":  0
+                                       },
+                                       {
+                                           "Server":  "IST-DC01.kodyazilim120.local",
+                                           "Partner":  "ANK-DC01",
+                                           "Partition":  "DC=DomainDnsZones,DC=kodyazilim120,DC=local",
+                                           "LastReplicationAttempt":  "0",
+                                           "LastReplicationSuccess":  "2026-12-27 15:12:11",
+                                           "LastReplicationResult":  0,
+                                           "ConsecutiveReplicationFailures":  0
+                                       }
+                                   ],
+                   "ReplicationFailureCount":  0,
+                   "PSComputerName":  "localhost",
+                   "RunspaceId":  "f4d06ede-da7a-4a86-8d4e-e47745556cb8",
+                   "PSShowComputerName":  false
+               }
+}

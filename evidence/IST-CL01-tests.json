@@ -1,0 +1,388 @@
+{
+    "VM":  "IST-CL01",
+    "Time":  "2026-12-27T17:02:32.9176401+03:00",
+    "Passed":  true,
+    "Checks":  [
+                   {
+                       "Name":  "ExpectedDomainAndHostname",
+                       "Passed":  true,
+                       "Expected":  "IST-CL01.kodyazilim120.local",
+                       "Actual":  "IST-CL01.kodyazilim120.local"
+                   },
+                   {
+                       "Name":  "ComputerOuAndDnsHostname",
+                       "Passed":  true,
+                       "Expected":  "CN=IST-CL01,OU=Yazilim,OU=Bilgisayarlar,DC=kodyazilim120,DC=local",
+                       "Actual":  {
+                                      "DistinguishedName":  "CN=IST-CL01,OU=Yazilim,OU=Bilgisayarlar,DC=kodyazilim120,DC=local",
+                                      "DnsHostName":  "IST-CL01.kodyazilim120.local"
+                                  }
+                   },
+                   {
+                       "Name":  "DhcpLease",
+                       "Passed":  true,
+                       "Expected":  "DHCP from 10.120.10.10; 10.120.10.51-254; unexpired lease",
+                       "Actual":  {
+                                      "DHCPEnabled":  true,
+                                      "DHCPServer":  "10.120.10.10",
+                                      "DHCPLeaseObtained":  "\/Date(1798376505000)\/",
+                                      "DHCPLeaseExpires":  "\/Date(1799067705000)\/",
+                                      "IPAddress":  [
+                                                        "10.120.10.51",
+                                                        "fe80::86f3:d2f5:efc1:eea5"
+                                                    ],
+                                      "IPSubnet":  [
+                                                       "255.255.255.0",
+                                                       "64"
+                                                   ],
+                                      "DefaultIPGateway":  [
+                                                               "10.120.10.1"
+                                                           ],
+                                      "DNSServerSearchOrder":  [
+                                                                   "10.120.10.10",
+                                                                   "10.120.20.10"
+                                                               ],
+                                      "DNSDomain":  "kodyazilim120.local"
+                                  }
+                   },
+                   {
+                       "Name":  "SubnetAndGateway",
+                       "Passed":  true,
+                       "Expected":  "255.255.255.0; gateway 10.120.10.1",
+                       "Actual":  {
+                                      "DHCPEnabled":  true,
+                                      "DHCPServer":  "10.120.10.10",
+                                      "DHCPLeaseObtained":  "\/Date(1798376505000)\/",
+                                      "DHCPLeaseExpires":  "\/Date(1799067705000)\/",
+                                      "IPAddress":  [
+                                                        "10.120.10.51",
+                                                        "fe80::86f3:d2f5:efc1:eea5"
+                                                    ],
+                                      "IPSubnet":  [
+                                                       "255.255.255.0",
+                                                       "64"
+                                                   ],
+                                      "DefaultIPGateway":  [
+                                                               "10.120.10.1"
+                                                           ],
+                                      "DNSServerSearchOrder":  [
+                                                                   "10.120.10.10",
+                                                                   "10.120.20.10"
+                                                               ],
+                                      "DNSDomain":  "kodyazilim120.local"
+                                  }
+                   },
+                   {
+                       "Name":  "DhcpDnsOptions",
+                       "Passed":  true,
+                       "Expected":  {
+                                        "Servers":  [
+                                                        "10.120.10.10",
+                                                        "10.120.20.10"
+                                                    ],
+                                        "Suffix":  "kodyazilim120.local"
+                                    },
+                       "Actual":  {
+                                      "Servers":  [
+                                                      "10.120.10.10",
+                                                      "10.120.20.10"
+                                                  ],
+                                      "Suffix":  "kodyazilim120.local"
+                                  }
+                   },
+                   {
+                       "Name":  "IntranetDns",
+                       "Passed":  true,
+                       "Expected":  "10.120.10.20",
+                       "Actual":  [
+                                      "10.120.10.20"
+                                  ]
+                   },
+                   {
+                       "Name":  "IntranetPortalContent",
+                       "Passed":  true,
+                       "Expected":  [
+                                        "KOD YAZILIM",
+                                        "T=120",
+                                        "IST-SRV01",
+                                        "10.120.10.20",
+                                        "kodyazilim120.local"
+                                    ],
+                       "Actual":  {
+                                      "RequiredMarkers":  [
+                                                              "KOD YAZILIM",
+                                                              "T=120",
+                                                              "IST-SRV01",
+                                                              "10.120.10.20",
+                                                              "kodyazilim120.local"
+                                                          ],
+                                      "MissingMarkers":  [
+
+                                                         ],
+                                      "Length":  827
+                                  }
+                   },
+                   {
+                       "Name":  "DnsSinkhole:facebook.com",
+                       "Passed":  true,
+                       "Expected":  "127.0.0.1",
+                       "Actual":  [
+                                      "127.0.0.1"
+                                  ]
+                   },
+                   {
+                       "Name":  "DnsSinkhole:www.facebook.com",
+                       "Passed":  true,
+                       "Expected":  "127.0.0.1",
+                       "Actual":  [
+                                      "127.0.0.1"
+                                  ]
+                   },
+                   {
+                       "Name":  "DnsSinkhole:kod120-check.facebook.com",
+                       "Passed":  true,
+                       "Expected":  "127.0.0.1",
+                       "Actual":  [
+                                      "127.0.0.1"
+                                  ]
+                   },
+                   {
+                       "Name":  "DnsSinkhole:tiktok.com",
+                       "Passed":  true,
+                       "Expected":  "127.0.0.1",
+                       "Actual":  [
+                                      "127.0.0.1"
+                                  ]
+                   },
+                   {
+                       "Name":  "DnsSinkhole:www.tiktok.com",
+                       "Passed":  true,
+                       "Expected":  "127.0.0.1",
+                       "Actual":  [
+                                      "127.0.0.1"
+                                  ]
+                   },
+                   {
+                       "Name":  "DnsSinkhole:kod120-check.tiktok.com",
+                       "Passed":  true,
+                       "Expected":  "127.0.0.1",
+                       "Actual":  [
+                                      "127.0.0.1"
+                                  ]
+                   },
+                   {
+                       "Name":  "LocalAdministratorsPolicyMember",
+                       "Passed":  true,
+                       "Expected":  {
+                                        "Name":  "KODYAZILIM120\\GRP_Lokal_Adminler",
+                                        "SID":  "S-1-5-21-3458748878-1594798404-790164446-1110",
+                                        "ObjectClass":  "Group"
+                                    },
+                       "Actual":  [
+                                      {
+                                          "Name":  "IST-CL01\\Administrator",
+                                          "SID":  "S-1-5-21-2382974572-3800435464-734597751-500",
+                                          "ObjectClass":  "User"
+                                      },
+                                      {
+                                          "Name":  "IST-CL01\\LabAdmin",
+                                          "SID":  "S-1-5-21-2382974572-3800435464-734597751-1000",
+                                          "ObjectClass":  "User"
+                                      },
+                                      {
+                                          "Name":  "KODYAZILIM120\\Domain Admins",
+                                          "SID":  "S-1-5-21-3458748878-1594798404-790164446-512",
+                                          "ObjectClass":  "Group"
+                                      },
+                                      {
+                                          "Name":  "KODYAZILIM120\\GRP_Lokal_Adminler",
+                                          "SID":  "S-1-5-21-3458748878-1594798404-790164446-1110",
+                                          "ObjectClass":  "Group"
+                                      }
+                                  ]
+                   },
+                   {
+                       "Name":  "Wsus:WUServer",
+                       "Passed":  true,
+                       "Expected":  "http://10.120.10.20:8530",
+                       "Actual":  "http://10.120.10.20:8530"
+                   },
+                   {
+                       "Name":  "Wsus:WUStatusServer",
+                       "Passed":  true,
+                       "Expected":  "http://10.120.10.20:8530",
+                       "Actual":  "http://10.120.10.20:8530"
+                   },
+                   {
+                       "Name":  "Wsus:TargetGroupEnabled",
+                       "Passed":  true,
+                       "Expected":  1,
+                       "Actual":  1
+                   },
+                   {
+                       "Name":  "Wsus:TargetGroup",
+                       "Passed":  true,
+                       "Expected":  "Production_Yazilim_Test",
+                       "Actual":  "Production_Yazilim_Test"
+                   },
+                   {
+                       "Name":  "Wsus:UseWUServer",
+                       "Passed":  true,
+                       "Expected":  1,
+                       "Actual":  1
+                   },
+                   {
+                       "Name":  "Wsus:NoAutoUpdate",
+                       "Passed":  true,
+                       "Expected":  0,
+                       "Actual":  0
+                   },
+                   {
+                       "Name":  "Wsus:AUOptions",
+                       "Passed":  true,
+                       "Expected":  4,
+                       "Actual":  4
+                   },
+                   {
+                       "Name":  "Wsus:ScheduledInstallDay",
+                       "Passed":  true,
+                       "Expected":  0,
+                       "Actual":  0
+                   },
+                   {
+                       "Name":  "Wsus:ScheduledInstallTime",
+                       "Passed":  true,
+                       "Expected":  3,
+                       "Actual":  3
+                   }
+               ],
+    "DomainJoin":  "kodyazilim120.local",
+    "ComputerDirectory":  {
+                              "DistinguishedName":  "CN=IST-CL01,OU=Yazilim,OU=Bilgisayarlar,DC=kodyazilim120,DC=local",
+                              "DnsHostName":  "IST-CL01.kodyazilim120.local"
+                          },
+    "Lan":  {
+                "DHCPEnabled":  true,
+                "DHCPServer":  "10.120.10.10",
+                "DHCPLeaseObtained":  "\/Date(1798376505000)\/",
+                "DHCPLeaseExpires":  "\/Date(1799067705000)\/",
+                "IPAddress":  [
+                                  "10.120.10.51",
+                                  "fe80::86f3:d2f5:efc1:eea5"
+                              ],
+                "IPSubnet":  [
+                                 "255.255.255.0",
+                                 "64"
+                             ],
+                "DefaultIPGateway":  [
+                                         "10.120.10.1"
+                                     ],
+                "DNSServerSearchOrder":  [
+                                             "10.120.10.10",
+                                             "10.120.20.10"
+                                         ],
+                "DNSDomain":  "kodyazilim120.local"
+            },
+    "IntranetDns":  [
+                        "10.120.10.20"
+                    ],
+    "IntranetStatus":  200,
+    "IntranetContent":  {
+                            "RequiredMarkers":  [
+                                                    "KOD YAZILIM",
+                                                    "T=120",
+                                                    "IST-SRV01",
+                                                    "10.120.10.20",
+                                                    "kodyazilim120.local"
+                                                ],
+                            "MissingMarkers":  [
+
+                                               ],
+                            "Length":  827
+                        },
+    "Sinkholes":  [
+                      {
+                          "Name":  "facebook.com",
+                          "Addresses":  [
+                                            "127.0.0.1"
+                                        ]
+                      },
+                      {
+                          "Name":  "www.facebook.com",
+                          "Addresses":  [
+                                            "127.0.0.1"
+                                        ]
+                      },
+                      {
+                          "Name":  "kod120-check.facebook.com",
+                          "Addresses":  [
+                                            "127.0.0.1"
+                                        ]
+                      },
+                      {
+                          "Name":  "tiktok.com",
+                          "Addresses":  [
+                                            "127.0.0.1"
+                                        ]
+                      },
+                      {
+                          "Name":  "www.tiktok.com",
+                          "Addresses":  [
+                                            "127.0.0.1"
+                                        ]
+                      },
+                      {
+                          "Name":  "kod120-check.tiktok.com",
+                          "Addresses":  [
+                                            "127.0.0.1"
+                                        ]
+                      }
+                  ],
+    "BlockedFacebook":  [
+                            "127.0.0.1"
+                        ],
+    "BlockedTikTok":  [
+                          "127.0.0.1"
+                      ],
+    "LocalAdminGroup":  [
+                            "IST-CL01\\Administrator",
+                            "IST-CL01\\LabAdmin",
+                            "KODYAZILIM120\\Domain Admins",
+                            "KODYAZILIM120\\GRP_Lokal_Adminler"
+                        ],
+    "LocalAdminMembership":  [
+                                 {
+                                     "Name":  "IST-CL01\\Administrator",
+                                     "SID":  "S-1-5-21-2382974572-3800435464-734597751-500",
+                                     "ObjectClass":  "User"
+                                 },
+                                 {
+                                     "Name":  "IST-CL01\\LabAdmin",
+                                     "SID":  "S-1-5-21-2382974572-3800435464-734597751-1000",
+                                     "ObjectClass":  "User"
+                                 },
+                                 {
+                                     "Name":  "KODYAZILIM120\\Domain Admins",
+                                     "SID":  "S-1-5-21-3458748878-1594798404-790164446-512",
+                                     "ObjectClass":  "Group"
+                                 },
+                                 {
+                                     "Name":  "KODYAZILIM120\\GRP_Lokal_Adminler",
+                                     "SID":  "S-1-5-21-3458748878-1594798404-790164446-1110",
+                                     "ObjectClass":  "Group"
+                                 }
+                             ],
+    "Wsus":  "http://10.120.10.20:8530",
+    "WsusPolicy":  {
+                       "WUServer":  "http://10.120.10.20:8530",
+                       "WUStatusServer":  "http://10.120.10.20:8530",
+                       "TargetGroupEnabled":  1,
+                       "TargetGroup":  "Production_Yazilim_Test",
+                       "UseWUServer":  1,
+                       "NoAutoUpdate":  0,
+                       "AUOptions":  4,
+                       "ScheduledInstallDay":  0,
+                       "ScheduledInstallTime":  3
+                   },
+    "Finished":  "2026-12-27T17:06:49.3165518+03:00"
+}

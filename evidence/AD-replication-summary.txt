@@ -1,0 +1,18 @@
+Replication Summary Start Time: 2026-12-27 15:12:02
+
+Beginning data collection for replication summary, this may take awhile:
+  .....
+
+
+Source DSA          largest delta    fails/total %%   error
+ ANK-DC01                       0s    0 /   5    0  
+ IST-DC01                  01m:50s    0 /   5    0  
+
+
+Destination DSA     largest delta    fails/total %%   error
+ ANK-DC01                  01m:57s    0 /   5    0  
+ IST-DC01                     :03s    0 /   5    0  
+
+
+
+

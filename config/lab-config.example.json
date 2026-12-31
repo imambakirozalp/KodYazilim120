@@ -1,0 +1,6 @@
+{
+  "domain": "kodyazilim120.local",
+  "netbios": "KODYAZILIM120",
+  "password": "<CHANGE_ME_STRONG_AD_PASSWORD>",
+  "psk": "<CHANGE_ME_IPSEC_PRE_SHARED_KEY>"
+}

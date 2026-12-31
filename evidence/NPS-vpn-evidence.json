@@ -1,0 +1,59 @@
+{
+    "VM":  "IST-RTR01",
+    "CollectedAt":  "2026-12-27T23:21:09.1872317+03:00",
+    "FilterStartTime":  "2026-12-27T23:05:00.0000000",
+    "EventCount":  4,
+    "Passed":  true,
+    "AllowedUsersGranted6272":  true,
+    "DeniedUsersRejected6273Reason65":  true,
+    "GrantSummary":  [
+                         "6272:KODYAZILIM120\\ademir:Kod120-VPN-Developers",
+                         "6272:KODYAZILIM120\\nyavuz:Kod120-VPN-Developers"
+                     ],
+    "DenySummary":  [
+                        "6273:KODYAZILIM120\\hcelik:Reason=65",
+                        "6273:KODYAZILIM120\\skurt:Reason=65"
+                    ],
+    "Events":  [
+                   {
+                       "TimeCreated":  "2026-12-27T23:13:21.7218086+03:00",
+                       "Id":  6272,
+                       "LevelDisplayName":  "Information",
+                       "AccountName":  "KODYAZILIM120\\ademir",
+                       "NetworkPolicyName":  "Kod120-VPN-Developers",
+                       "ReasonCode":  null,
+                       "CallingStationId":  "192.168.1.150",
+                       "Message":  "Network Policy Server granted access to a user.\r\n\r\nUser:\r\n\tSecurity ID:\t\t\tS-1-5-21-3458748878-1594798404-790164446-1111\r\n\tAccount Name:\t\t\tKODYAZILIM120\\ademir\r\n\tAccount Domain:\t\t\tKODYAZILIM120\r\n\tFully Qualified Account Name:\tKODYAZILIM120\\ademir\r\n\r\nClient Machine:\r\n\tSecurity ID:\t\t\tS-1-0-0\r\n\tAccount Name:\t\t\t-\r\n\tFully Qualified Account Name:\t-\r\n\tCalled Station Identifier:\t\t192.168.1.120\r\n\tCalling Station Identifier:\t\t192.168.1.150\r\n\r\nNAS:\r\n\tNAS IPv4 Address:\t\t10.120.10.1\r\n\tNAS IPv6 Address:\t\t-\r\n\tNAS Identifier:\t\t\tIST-RTR01\r\n\tNAS Port-Type:\t\t\tVirtual\r\n\tNAS Port:\t\t\t11\r\n\r\nRADIUS Client:\r\n\tClient Friendly Name:\t\tIST-RTR01\r\n\tClient IP Address:\t\t\t10.120.10.1\r\n\r\nAuthentication Details:\r\n\tConnection Request Policy Name:\tMicrosoft Routing and Remote Access Service Policy\r\n\tNetwork Policy Name:\t\tKod120-VPN-Developers\r\n\tAuthentication Provider:\t\tWindows\r\n\tAuthentication Server:\t\tIST-RTR01.kodyazilim120.local\r\n\tAuthentication Type:\t\tMS-CHAPv2\r\n\tEAP Type:\t\t\t-\r\n\tAccount Session Identifier:\t\t-\r\n\tLogging Results:\t\t\tAccounting information was written to the local log file.\r\n"
+                   },
+                   {
+                       "TimeCreated":  "2026-12-27T23:15:07.9253015+03:00",
+                       "Id":  6272,
+                       "LevelDisplayName":  "Information",
+                       "AccountName":  "KODYAZILIM120\\nyavuz",
+                       "NetworkPolicyName":  "Kod120-VPN-Developers",
+                       "ReasonCode":  null,
+                       "CallingStationId":  "192.168.1.150",
+                       "Message":  "Network Policy Server granted access to a user.\r\n\r\nUser:\r\n\tSecurity ID:\t\t\tS-1-5-21-3458748878-1594798404-790164446-1123\r\n\tAccount Name:\t\t\tKODYAZILIM120\\nyavuz\r\n\tAccount Domain:\t\t\tKODYAZILIM120\r\n\tFully Qualified Account Name:\tKODYAZILIM120\\nyavuz\r\n\r\nClient Machine:\r\n\tSecurity ID:\t\t\tS-1-0-0\r\n\tAccount Name:\t\t\t-\r\n\tFully Qualified Account Name:\t-\r\n\tCalled Station Identifier:\t\t192.168.1.120\r\n\tCalling Station Identifier:\t\t192.168.1.150\r\n\r\nNAS:\r\n\tNAS IPv4 Address:\t\t10.120.10.1\r\n\tNAS IPv6 Address:\t\t-\r\n\tNAS Identifier:\t\t\tIST-RTR01\r\n\tNAS Port-Type:\t\t\tVirtual\r\n\tNAS Port:\t\t\t11\r\n\r\nRADIUS Client:\r\n\tClient Friendly Name:\t\tIST-RTR01\r\n\tClient IP Address:\t\t\t10.120.10.1\r\n\r\nAuthentication Details:\r\n\tConnection Request Policy Name:\tMicrosoft Routing and Remote Access Service Policy\r\n\tNetwork Policy Name:\t\tKod120-VPN-Developers\r\n\tAuthentication Provider:\t\tWindows\r\n\tAuthentication Server:\t\tIST-RTR01.kodyazilim120.local\r\n\tAuthentication Type:\t\tMS-CHAPv2\r\n\tEAP Type:\t\t\t-\r\n\tAccount Session Identifier:\t\t-\r\n\tLogging Results:\t\t\tAccounting information was written to the local log file.\r\n"
+                   },
+                   {
+                       "TimeCreated":  "2026-12-27T23:15:26.9422007+03:00",
+                       "Id":  6273,
+                       "LevelDisplayName":  "Information",
+                       "AccountName":  "KODYAZILIM120\\hcelik",
+                       "NetworkPolicyName":  "Connections to Microsoft Routing and Remote Access server",
+                       "ReasonCode":  65,
+                       "CallingStationId":  "192.168.1.150",
+                       "Message":  "Network Policy Server denied access to a user.\r\n\r\nContact the Network Policy Server administrator for more information.\r\n\r\nUser:\r\n\tSecurity ID:\t\t\tS-1-5-21-3458748878-1594798404-790164446-1118\r\n\tAccount Name:\t\t\tKODYAZILIM120\\hcelik\r\n\tAccount Domain:\t\t\tKODYAZILIM120\r\n\tFully Qualified Account Name:\tkodyazilim120.local/Kullanicilar/IK/Hale Celik\r\n\r\nClient Machine:\r\n\tSecurity ID:\t\t\tS-1-0-0\r\n\tAccount Name:\t\t\t-\r\n\tFully Qualified Account Name:\t-\r\n\tCalled Station Identifier:\t\t192.168.1.120\r\n\tCalling Station Identifier:\t\t192.168.1.150\r\n\r\nNAS:\r\n\tNAS IPv4 Address:\t\t10.120.10.1\r\n\tNAS IPv6 Address:\t\t-\r\n\tNAS Identifier:\t\t\tIST-RTR01\r\n\tNAS Port-Type:\t\t\tVirtual\r\n\tNAS Port:\t\t\t11\r\n\r\nRADIUS Client:\r\n\tClient Friendly Name:\t\tIST-RTR01\r\n\tClient IP Address:\t\t\t10.120.10.1\r\n\r\nAuthentication Details:\r\n\tConnection Request Policy Name:\tMicrosoft Routing and Remote Access Service Policy\r\n\tNetwork Policy Name:\t\tConnections to Microsoft Routing and Remote Access server\r\n\tAuthentication Provider:\t\tWindows\r\n\tAuthentication Server:\t\tIST-RTR01.kodyazilim120.local\r\n\tAuthentication Type:\t\tMS-CHAPv2\r\n\tEAP Type:\t\t\t-\r\n\tAccount Session Identifier:\t\t-\r\n\tLogging Results:\t\t\tAccounting information was written to the local log file.\r\n\tReason Code:\t\t\t65\r\n\tReason:\t\t\t\tThe Network Access Permission setting in the dial-in properties of the user account in Active Directory is set to Deny access to the user. To change the Network Access Permission setting to either Allow access or Control access through NPS Network Policy, obtain the properties of the user account in Active Directory Users and Computers, click the Dial-in tab, and change Network Access Permission.\r\n"
+                   },
+                   {
+                       "TimeCreated":  "2026-12-27T23:15:35.3746839+03:00",
+                       "Id":  6273,
+                       "LevelDisplayName":  "Information",
+                       "AccountName":  "KODYAZILIM120\\skurt",
+                       "NetworkPolicyName":  "Connections to Microsoft Routing and Remote Access server",
+                       "ReasonCode":  65,
+                       "CallingStationId":  "192.168.1.150",
+                       "Message":  "Network Policy Server denied access to a user.\r\n\r\nContact the Network Policy Server administrator for more information.\r\n\r\nUser:\r\n\tSecurity ID:\t\t\tS-1-5-21-3458748878-1594798404-790164446-1127\r\n\tAccount Name:\t\t\tKODYAZILIM120\\skurt\r\n\tAccount Domain:\t\t\tKODYAZILIM120\r\n\tFully Qualified Account Name:\tkodyazilim120.local/Kullanicilar/Satis/Selin Kurt\r\n\r\nClient Machine:\r\n\tSecurity ID:\t\t\tS-1-0-0\r\n\tAccount Name:\t\t\t-\r\n\tFully Qualified Account Name:\t-\r\n\tCalled Station Identifier:\t\t192.168.1.120\r\n\tCalling Station Identifier:\t\t192.168.1.150\r\n\r\nNAS:\r\n\tNAS IPv4 Address:\t\t10.120.10.1\r\n\tNAS IPv6 Address:\t\t-\r\n\tNAS Identifier:\t\t\tIST-RTR01\r\n\tNAS Port-Type:\t\t\tVirtual\r\n\tNAS Port:\t\t\t11\r\n\r\nRADIUS Client:\r\n\tClient Friendly Name:\t\tIST-RTR01\r\n\tClient IP Address:\t\t\t10.120.10.1\r\n\r\nAuthentication Details:\r\n\tConnection Request Policy Name:\tMicrosoft Routing and Remote Access Service Policy\r\n\tNetwork Policy Name:\t\tConnections to Microsoft Routing and Remote Access server\r\n\tAuthentication Provider:\t\tWindows\r\n\tAuthentication Server:\t\tIST-RTR01.kodyazilim120.local\r\n\tAuthentication Type:\t\tMS-CHAPv2\r\n\tEAP Type:\t\t\t-\r\n\tAccount Session Identifier:\t\t-\r\n\tLogging Results:\t\t\tAccounting information was written to the local log file.\r\n\tReason Code:\t\t\t65\r\n\tReason:\t\t\t\tThe Network Access Permission setting in the dial-in properties of the user account in Active Directory is set to Deny access to the user. To change the Network Access Permission setting to either Allow access or Control access through NPS Network Policy, obtain the properties of the user account in Active Directory Users and Computers, click the Dial-in tab, and change Network Access Permission.\r\n"
+                   }
+               ]
+}

@@ -1,0 +1,47 @@
+{
+    "Time":  "2026-12-07T23:24:23.1878562+03:00",
+    "Quotas":  [
+                   {
+                       "SoftLimit":  false,
+                       "SizeBytes":  21474836480,
+                       "Folder":  "Ortak",
+                       "Thresholds":  [
+                                          85
+                                      ],
+                       "Passed":  true
+                   },
+                   {
+                       "SoftLimit":  true,
+                       "SizeBytes":  53687091200,
+                       "Folder":  "IK",
+                       "Thresholds":  [
+                                          90
+                                      ],
+                       "Passed":  true
+                   }
+               ],
+    "FileScreens":  [
+                        {
+                            "RestrictedWriteBlocked":  true,
+                            "Extension":  "exe",
+                            "Folder":  "Ortak",
+                            "TextWriteAllowed":  true,
+                            "Passed":  true
+                        },
+                        {
+                            "RestrictedWriteBlocked":  true,
+                            "Extension":  "iso",
+                            "Folder":  "IK",
+                            "TextWriteAllowed":  true,
+                            "Passed":  true
+                        }
+                    ],
+    "QuotaEmail":  {
+                       "RunTag":  "bcd244dbb3614a2ea94b0e4cf4bcf077",
+                       "CapturedFiles":  [
+                                             "20261207-232432-6100.eml",
+                                             "20261207-232435-8171.eml"
+                                         ],
+                       "Passed":  true
+                   }
+}

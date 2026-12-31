@@ -1,0 +1,17 @@
+{
+    "ExpectedPeerInterface":  "ANK-RTR01",
+    "Passed":  true,
+    "MatchingRoutes":  [
+                           {
+                               "DestinationPrefix":  "10.120.20.0/24",
+                               "InterfaceAlias":  "ANK-RTR01",
+                               "Protocol":  8,
+                               "RouteMetric":  3,
+                               "NextHop":  "10.120.254.2",
+                               "State":  0
+                           }
+                       ],
+    "VM":  "IST-RTR01",
+    "ExpectedRemotePrefix":  "10.120.20.0/24",
+    "Time":  "2026-12-19T20:53:08.0047789+03:00"
+}

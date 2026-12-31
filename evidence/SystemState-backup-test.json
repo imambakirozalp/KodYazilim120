@@ -1,0 +1,13 @@
+{
+    "JobHResult":  "0",
+    "VerificationMethod":  "Matching completed Windows Server Backup job and recoverable System State version",
+    "RequestedPath":  "E:\\Backups\\SystemState",
+    "Passed":  true,
+    "Finished":  "2026-12-25T23:50:50.7099036+03:00",
+    "Phase":  "Completed",
+    "VersionsExit":  0,
+    "JobStart":  "25.12.2026 20:18",
+    "BackupExit":  null,
+    "DetailedHResult":  "0",
+    "NativePath":  "E:\\WindowsImageBackup"
+}
